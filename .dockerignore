@@ -1,0 +1,13 @@
+__pycache__
+.pytest_cache
+.git
+.gitignore
+*.pyc
+.env
+.env.example
+data/
+output/
+skills/
+tests/
+*.md
+0.3

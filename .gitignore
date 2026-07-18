@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+data/
+output/
+skills/
+*.egg-info/
+dist/
+build/
+.venv/
+.idea/
+.vscode/
+0.3
